@@ -170,7 +170,7 @@ SportsCYD/
 - `setInsecure()` is used for the TLS connection — certificate validation is skipped, which is fine for a read-only public API on a local device
 - The ESPN API is undocumented and unofficial — it has been stable for years but could change without notice
 - `MAX_GAMES` is set to 80, which comfortably handles a full week of any sport
-
+EXTRA NOTE: I don't watch sports and only tested all teams and the NBA. So. I don't know if everything works, or if it shows info  people who watch sports want to see. If you flash this and want to make any suggestions feel free to do so. 
 ---
 
 ## License
